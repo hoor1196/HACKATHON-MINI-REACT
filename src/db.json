@@ -1,0 +1,21 @@
+{
+  "users": [
+    { "id": 1, "name": "Admin", "email": "admin@test.com", "password": "123456", "role": "admin" },
+    { "id": 2, "name": "Manager", "email": "manager@test.com", "password": "123456", "role": "manager" },
+    { "id": 3, "name": "User", "email": "user@test.com", "password": "123456", "role": "user" }
+  ],
+  "products": [
+    { "id": 1, "name": "Burger", "price": 200, "stock": 50 },
+    { "id": 2, "name": "Pizza", "price": 500, "stock": 20 }
+  ],
+  "branches": [
+    { "id": 1, "name": "Branch A", "location": "Karachi" },
+    { "id": 2, "name": "Branch B", "location": "Lahore" }
+  ],
+  "orders": [
+    { "id": 1, "userId": 3, "productId": 1, "status": "pending" }
+  ],
+  "reviews": [
+    { "id": 1, "userId": 3, "comment": "Great service!", "rating": 5 }
+  ]
+}
